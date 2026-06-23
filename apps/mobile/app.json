@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Relo",
+    "slug": "relo",
+    "scheme": "relo",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"]
+  }
+}

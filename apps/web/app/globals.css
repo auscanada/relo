@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background: #eef2f6;
+  color: #172033;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+.field {
+  width: 100%;
+  min-height: 2.65rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  background: white;
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #64748b;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.button {
+  min-height: 2.65rem;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1rem;
+  font-weight: 800;
+}
+
+.button-primary {
+  background: #0f766e;
+  color: white;
+}
+
+.button-secondary {
+  border: 1px solid #cbd5e1;
+  background: white;
+}

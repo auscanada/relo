@@ -1,0 +1,7 @@
+project_id = "relo"
+
+[functions.estimate-relocation]
+verify_jwt = true
+
+[functions.list-estimates]
+verify_jwt = true
